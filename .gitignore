@@ -52,6 +52,9 @@ reliability/
 # Personal notes — never commit
 AEGIS_apla_logia.md
 
+# Grant proposal concept notes — never commit
+proposals/
+
 # Media / recordings
 *.mp4
 *.mov
