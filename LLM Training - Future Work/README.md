@@ -28,8 +28,9 @@ focused on the multi-agent decision-support system itself.
   providers. Nothing in the AEGIS code depended on this folder.
 - Local models for the AEGIS expert agents remain future work; that work now
   happens in SEMA, with AEGIS as its first consumer.
-- The state of this folder before the move is in this repository's history,
-  up to commit `e5a69e3`.
+- The last state of this folder that was committed here is at commit
+  `e5a69e3`. Work done after that commit was never committed in this
+  repository; it exists in SEMA only.
 
 ## Where to find it
 
