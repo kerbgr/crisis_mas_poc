@@ -427,13 +427,7 @@ crisis_mas_poc/
 ├── models/                          # Pydantic data models
 │   └── data_models.py              # Type-safe data structures
 │
-├── LLM Training/                    # LLM training methodology
-│   ├── README.md                    # Zero-to-hero training roadmap
-│   ├── data_collection/            # Data collection scripts
-│   ├── fine_tuning/                # Fine-tuning configurations
-│   ├── evaluation/                 # Evaluation benchmarks
-│   ├── tools/                      # Automation tools (14 subdirectories)
-│   └── examples/                   # Complete training examples
+├── LLM Training - Future Work/      # Pointer: this work moved to the SEMA project
 │
 ├── results/                         # Output directory (auto-generated)
 │   ├── results.json                # Decision outputs
